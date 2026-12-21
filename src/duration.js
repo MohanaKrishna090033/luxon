@@ -608,7 +608,7 @@ export default class Duration {
    * @return {number}
    */
   toMillis() {
-    if (!this.isValid) return NaN;
+    if (!this.isValid) return Number.NaN;
 
     return durationToMillis(this.matrix, this.values);
   }
