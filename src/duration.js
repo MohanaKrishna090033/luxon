@@ -1006,7 +1006,7 @@ export default class Duration {
    * @return {number}
    */
   get seconds() {
-    return this.isValid ? this.values.seconds || 0 : NaN;
+    return this.isValid ? this.values.seconds || 0 : Number.NaN;
   }
 
   /**
