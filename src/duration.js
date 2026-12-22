@@ -958,7 +958,7 @@ export default class Duration {
    * @type {number}
    */
   get quarters() {
-    return this.isValid ? this.values.quarters || 0 : NaN;
+    return this.isValid ? this.values.quarters || 0 : Number.NaN;
   }
 
   /**
