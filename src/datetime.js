@@ -2119,7 +2119,7 @@ export default class DateTime {
    * @return {number}
    */
   toSeconds() {
-    return this.isValid ? this.ts / 1000 : NaN;
+    return this.isValid ? this.ts / 1000 : Number.NaN;
   }
 
   /**
