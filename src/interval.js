@@ -254,7 +254,7 @@ export default class Interval {
    * @return {number}
    */
   length(unit = "milliseconds") {
-    return this.isValid ? this.toDuration(...[unit]).get(unit) : NaN;
+    return this.isValid ? this.toDuration(...[unit]).get(unit) : Number.NaN;
   }
 
   /**
