@@ -199,7 +199,7 @@ export default class IANAZone extends Zone {
    * @return {number}
    */
   offset(ts) {
-    if (!this.valid) return NaN;
+    if (!this.valid) return Number.NaN;
     const date = new Date(ts);
 
     if (isNaN(date)) return NaN;
