@@ -966,7 +966,7 @@ export default class Duration {
    * @type {number}
    */
   get months() {
-    return this.isValid ? this.values.months || 0 : NaN;
+    return this.isValid ? this.values.months || 0 : Number.NaN;
   }
 
   /**
