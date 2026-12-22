@@ -267,7 +267,7 @@ export default class Interval {
    * @return {number}
    */
   count(unit = "milliseconds", opts) {
-    if (!this.isValid) return NaN;
+    if (!this.isValid) return Number.NaN;
     const start = this.start.startOf(unit, opts);
     let end;
     if (opts?.useLocaleWeeks) {
