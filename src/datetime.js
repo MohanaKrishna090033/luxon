@@ -1390,7 +1390,7 @@ export default class DateTime {
    * @type {number}
    */
   get offset() {
-    return this.isValid ? +this.o : NaN;
+    return this.isValid ? +this.o : Number.NaN;
   }
 
   /**
