@@ -1209,7 +1209,7 @@ export default class DateTime {
    * @type {number}
    */
   get quarter() {
-    return this.isValid ? Math.ceil(this.c.month / 3) : NaN;
+    return this.isValid ? Math.ceil(this.c.month / 3) : Number.NaN;
   }
 
   /**
