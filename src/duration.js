@@ -982,7 +982,7 @@ export default class Duration {
    * @type {number}
    */
   get days() {
-    return this.isValid ? this.values.days || 0 : NaN;
+    return this.isValid ? this.values.days || 0 : Number.NaN;
   }
 
   /**
