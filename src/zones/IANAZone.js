@@ -199,10 +199,10 @@ export default class IANAZone extends Zone {
    * @return {number}
    */
   offset(ts) {
-    if (!this.valid) return NaN;
+    if (!this.valid) return Number.NaN;
     const date = new Date(ts);
 
-    if (isNaN(date)) return NaN;
+    if (Number.isNaN(Number(date))) return Number.NaN;
 
     const dtf = makeDTF(this.name);
     let [year, month, day, adOrBc, hour, minute, second] = dtf.formatToParts

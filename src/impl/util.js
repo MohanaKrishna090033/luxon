@@ -280,7 +280,7 @@ export function signedOffset(offHourStr, offMinuteStr) {
     offHour = 0;
   }
 
-  const offMin = parseInt(offMinuteStr, 10) || 0,
+  const offMin = Number.parseInt(offMinuteStr, 10) || 0,
     offMinSigned = offHour < 0 || Object.is(offHour, -0) ? -offMin : offMin;
   return offHour * 60 + offMinSigned;
 }

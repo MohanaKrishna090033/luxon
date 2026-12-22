@@ -48,7 +48,7 @@ const hanidecChars = numberingSystems.hanidec.replace(/[\[|\]]/g, "").split("");
 
 export function parseDigits(str) {
   let value = parseInt(str, 10);
-  if (isNaN(value)) {
+  if (Number.isNaN(value)) {
     value = "";
     for (let i = 0; i < str.length; i++) {
       const code = str.charCodeAt(i);

@@ -1209,7 +1209,7 @@ export default class DateTime {
    * @type {number}
    */
   get quarter() {
-    return this.isValid ? Math.ceil(this.c.month / 3) : NaN;
+    return this.isValid ? Math.ceil(this.c.month / 3) : Number.NaN;
   }
 
   /**
@@ -1390,7 +1390,7 @@ export default class DateTime {
    * @type {number}
    */
   get offset() {
-    return this.isValid ? +this.o : NaN;
+    return this.isValid ? +this.o : Number.NaN;
   }
 
   /**
@@ -2119,7 +2119,7 @@ export default class DateTime {
    * @return {number}
    */
   toSeconds() {
-    return this.isValid ? this.ts / 1000 : NaN;
+    return this.isValid ? this.ts / 1000 : Number.NaN;
   }
 
   /**
